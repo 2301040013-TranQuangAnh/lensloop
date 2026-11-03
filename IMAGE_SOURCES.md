@@ -1,16 +1,39 @@
-# LensLoop v3 — Image sources
+# Camera product photo URLs
 
-Ảnh sản phẩm được tải trực tiếp từ các website bên ngoài; cần Internet khi mở demo. Chưa xác nhận giấy phép tái sử dụng, chỉ sử dụng trong bản demo nội bộ. Không được mô tả là ảnh máy đang sở hữu hoặc ảnh tự chụp.
+These are real photos of the corresponding models, embedded by URL from external websites. Availability and usage rights may change. Downloading/redistributing for public commercial use requires permissions.
 
-- **Canon EOS R50 + RF-S 18–45mm**: https://thecamerastore.com/products/canon-eos-r50-with-rf-s-18-45mm
-  - Image URL: https://thecamerastore.com/cdn/shop/products/Canon-EOS-R50_800x.jpg?v=1764305174
-- **Sony a6400 body**: https://thecamerastore.com/products/sony-a6400-mirrorless-body
-  - Image URL: https://thecamerastore.com/cdn/shop/products/Sony-a6400-Body-03_800x.jpg?v=1780076544
-- **Fujifilm X-T30 II + XF 18–55mm**: https://www.emania.com.br/camera-fujifilm-x-t30-ii-mirrorless-preta-lente-xf-18-55mm-f28-4r-lm-ois/p
-  - Image URL: https://emania.vteximg.com.br/arquivos/ids/212235-1000-1000/camera-fujifilm-x-t30-ii-mirrorless-preta-lente-xf-18-55mm-f28-4r-lm-ois--1-.png?v=637665513632470000
-- **Canon EOS M50 Mark II + EF-M 15–45mm**: https://shashinki.com/shop/canon-m50mark2-1545mm-55200mm-p-46958.html
-  - Image URL: https://shashinki.com/shop/getimage/products/cn-m502-2lk-blk-7.jpg
-- **Nikon Z fc + NIKKOR Z 28mm**: https://omaxphoto.com/de/products/nikon-z-fc-mirrorless-digital-camera-with-28mm-lens
-  - Image URL: https://omaxphoto.com/cdn/shop/products/nikon-zfc-mirrorless-camera-with-28mm-kit-lens-64gb-card-bag-323866.jpg?v=1649060383&width=1500
-- **Sony ZV-E10 body**: https://thecamerastore.com/products/sony-zv-e10-body
-  - Image URL: https://thecamerastore.com/cdn/shop/files/Sony-ZV-E10-Body-04_800x.jpg?v=1764265277
+## canon-r6ii
+- Image: https://www.weber-foto.de/thumbnail/40/b1/b8/1775728669/canon_eos_r6_ii_set_mit_rf_2816-28_mm_is_24781_1800x1200.jpg?ts=1775728669
+- Source page: https://www.weber-foto.de/p/canon-eos-r6-ii-set-mit-rf-2-8-16-28-mm-is-stm/1158141216428
+
+## canon-r8
+- Image: https://dtz3um9jw7ngl.cloudfront.net/p/l/1012111K/1012111K.jpg
+- Source page: https://www.parkcameras.com/shop/canon-eos-r8-mirrorless-camera-body_1012111k
+
+## sony-a7iv
+- Image: https://multimedia.bbycastatic.ca/multimedia/products/1500x1500/157/15779/15779886.jpg
+- Source page: https://www.bestbuy.ca/en-ca/product/sony-alpha-7-iv-full-frame-mirrorless-camera-body-only/15779886
+
+## sony-a7cii
+- Image: https://www.rockbrookcamera.com/cdn/shop/files/Sony-A7CIIBodyBlack-FrontSide-212137.jpg?v=1694025656
+- Source page: https://www.rockbrookcamera.com/products/sony-a7c-ii-body-black
+
+## sony-zve10ii
+- Image: https://www.jaskamerakauppa.fi/77707/sony-zve10ii.jpg
+- Source page: https://www.jaskamerakauppa.fi/en/shop/18727-sony-zve10ii.html
+
+## fuji-xs20
+- Image: https://www.adcom.it/public/images/big/uhfvxrc7.png
+- Source page: https://www.adcom.it/en/cameras-drones/mirrorless-cameras/aps-c-sensor/fuji-x-s20-body/p_n_34_435_3279_65085
+
+## fuji-xt5
+- Image: https://cdn.shoplightspeed.com/shops/650021/files/49828669/fujifilm-fujifilm-x-t5-camera-body-black.jpg
+- Source page: https://www.stewartsphoto.com/fujifilm-x-t5-camera-body-black.html
+
+## nikon-z50ii
+- Image: https://www.nikon-mea.com/media/catalog/product/0/3/03_z50ii_front.png?canvas=%3A&fit=bounds&format=jpeg&height=&optimize=high&width=
+- Source page: https://www.nikon-mea.com/z50ii-body
+
+## nikon-z6iii
+- Image: https://eshop.nikc.nikon.com/upload/eshop/prdt/NK0003184/NK0003184_big_img1.jpg
+- Source page: https://eshop.nikc.nikon.com/product/NK0003184
