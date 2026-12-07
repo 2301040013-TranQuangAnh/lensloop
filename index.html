@@ -33,7 +33,23 @@
 
 /* LensLoop v7 refinements */
 .quote-box{border:1px solid #b9d6cb;background:#eef7f1;border-radius:15px;padding:19px;margin:20px 0}.quote-box h3{margin:0 0 12px;color:#234b45}.quote-box .summary{border-bottom:1px solid #d7e5dc;padding:10px 0}.quote-box .total{border-top:2px solid #91b6a5;margin-top:10px}.policylist{max-width:970px;margin:25px auto}.policylist .panel{margin:20px 0}.policylist h2{font-size:25px}.policylist h3{margin-top:22px;color:#234b45}.policylist p{line-height:1.8}.checkout-summary{position:sticky;top:90px;align-self:start}@media(max-width:850px){.checkout-summary{position:static}}
-</style></head><body><div class="top">Student project – E-Business, Hanoi University · Concept website · Không phát sinh giao dịch hoặc thanh toán thật</div><nav class="nav"><a href="#/" class="logo">lens<b>loop.</b></a><div class="links"><a href="#/">Trang chủ</a><a href="#/rent">Thuê máy ảnh</a><a href="#/buy">Mua máy ảnh</a><a href="#/tradein">Thu cũ đổi mới</a><a href="#/about">Về LensLoop</a><a href="#/policies">Chính sách</a></div><div class="navright"><a class="btn alt small" href="#/rent">Khám phá</a><a class="btn small" href="#/cart">Giỏ hàng <span id="cartCount">(0)</span></a><details class="mobile-nav" id="mobileNav"><summary aria-label="Mở menu điều hướng">☰ <span>Menu</span></summary><div class="mobile-nav-panel"><a href="#/">Trang chủ</a><a href="#/rent">Thuê máy ảnh</a><a href="#/buy">Mua máy ảnh</a><a href="#/tradein">Thu cũ đổi mới</a><a href="#/about">Về LensLoop</a><a href="#/policies">Chính sách</a><a href="#/orders">Đơn hàng của tôi</a></div></details></div></nav><main id="app"></main><footer class="footer"><div class="wrap"><div class="footergrid"><div><div class="logo">lens<b>loop.</b></div><p>Rent it. Shoot it. Own it.</p><p>Trải nghiệm thiết bị nhiếp ảnh theo cách của bạn. Thuê linh hoạt, mua dễ dàng, lựa chọn minh bạch.</p></div><div><strong>Khám phá</strong><a href="#/rent">Thuê máy ảnh</a><a href="#/buy">Mua máy ảnh</a><a href="#/tradein">Thu cũ đổi mới</a><a href="#/about">Về chúng tôi</a></div><div><strong>Hỗ trợ</strong><a href="#/policies">Chính sách & FAQ</a><a href="#/cart">Giỏ hàng</a><a href="#/checkout">Đặt hàng</a></div></div><hr style="border:0;border-top:1px solid #ffffff25;margin-top:30px"><small>LensLoop · Rent it. Shoot it. Own it. · Khám phá nhiếp ảnh theo cách của bạn.</small></div></footer><div class="toast" id="toast"></div><script>
+</style><style>
+/* Social media link belongs to the normal footer flow, not a floating overlay. */
+.footer-bottom{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-top:18px}
+.footer-bottom small{line-height:1.6}
+.footer .footer-social{display:inline-flex;align-items:center;gap:10px;margin:0;padding:6px 0;color:#e8f3ee;text-decoration:none;font-size:14px;font-weight:600}
+.footer-social-icon{display:inline-flex;align-items:center;justify-content:center;width:31px;height:31px;border-radius:50%;background:#1877f2;color:#fff;flex-shrink:0}
+.footer-social-icon svg{width:19px;height:19px;display:block;fill:currentColor}
+.footer .footer-social:hover{color:#fff;text-decoration:underline}
+.footer .footer-social:focus-visible{outline:2px solid #f6a765;outline-offset:3px;border-radius:4px}
+@media(max-width:560px){.footer-bottom{align-items:flex-start;flex-direction:column;gap:8px}}
+</style></head><body><div class="top">Student project – E-Business, Hanoi University · Concept website · Không phát sinh giao dịch hoặc thanh toán thật</div><nav class="nav"><a href="#/" class="logo">lens<b>loop.</b></a><div class="links"><a href="#/">Trang chủ</a><a href="#/rent">Thuê máy ảnh</a><a href="#/buy">Mua máy ảnh</a><a href="#/tradein">Thu cũ đổi mới</a><a href="#/about">Về LensLoop</a><a href="#/policies">Chính sách</a></div><div class="navright"><a class="btn alt small" href="#/rent">Khám phá</a><a class="btn small" href="#/cart">Giỏ hàng <span id="cartCount">(0)</span></a><details class="mobile-nav" id="mobileNav"><summary aria-label="Mở menu điều hướng">☰ <span>Menu</span></summary><div class="mobile-nav-panel"><a href="#/">Trang chủ</a><a href="#/rent">Thuê máy ảnh</a><a href="#/buy">Mua máy ảnh</a><a href="#/tradein">Thu cũ đổi mới</a><a href="#/about">Về LensLoop</a><a href="#/policies">Chính sách</a><a href="#/orders">Đơn hàng của tôi</a></div></details></div></nav><main id="app"></main><footer class="footer"><div class="wrap"><div class="footergrid"><div><div class="logo">lens<b>loop.</b></div><p>Rent it. Shoot it. Own it.</p><p>Trải nghiệm thiết bị nhiếp ảnh theo cách của bạn. Thuê linh hoạt, mua dễ dàng, lựa chọn minh bạch.</p></div><div><strong>Khám phá</strong><a href="#/rent">Thuê máy ảnh</a><a href="#/buy">Mua máy ảnh</a><a href="#/tradein">Thu cũ đổi mới</a><a href="#/about">Về chúng tôi</a></div><div><strong>Hỗ trợ</strong><a href="#/policies">Chính sách & FAQ</a><a href="#/cart">Giỏ hàng</a><a href="#/checkout">Đặt hàng</a></div></div><hr style="border:0;border-top:1px solid #ffffff25;margin-top:30px"><div class="footer-bottom">
+<small>LensLoop · Rent it. Shoot it. Own it. · Khám phá nhiếp ảnh theo cách của bạn.</small>
+<a class="footer-social" href="https://www.facebook.com/share/18vv5PKXBc/" target="_blank" rel="noopener noreferrer" aria-label="Facebook Page của LensLoop">
+<span class="footer-social-icon" aria-hidden="true"><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M18.7 2H15.1c-3.8 0-5.7 2.2-5.7 5.7v2H6.7v4.1h2.7V22h4.5v-8.2h3.4l.6-4.1h-4V7.9c0-1.2.3-1.8 1.9-1.8h2.9V2Z"/></svg></span>
+<span>Facebook</span>
+</a>
+</div></div></footer><div class="toast" id="toast"></div><script>
 const products=[
 {id:'canon-r50',brand:'Canon',name:'Canon EOS R50',kind:'both',condition:'Mới',category:'Mirrorless',daily:230000,sale:16990000,deposit:3000000,img:'https://thecamerastore.com/cdn/shop/products/Canon-EOS-R50_800x.jpg?v=1764305174',rentStock:3,saleStock:4,bookings:[],official:'https://vn.canon/vi/consumer/eos-r50/rf-s18-45mm-f-4-5-6-3-is-stm/product?category=photography&subcategory=interchangeable-lens-cameras',desc:'Máy ảnh mirrorless nhỏ gọn, phù hợp cho người mới bắt đầu chụp ảnh và quay video.',spec:['Cảm biến APS-C','Thiết kế gọn nhẹ','Lấy nét tự động','Phù hợp du lịch & vlog']},
 {id:'sony-a6400',brand:'Sony',name:'Sony Alpha A6400',kind:'both',condition:'Đã qua sử dụng',category:'Mirrorless',daily:280000,sale:15900000,deposit:3500000,img:'https://thecamerastore.com/cdn/shop/products/Sony-a6400-Body-03_800x.jpg?v=1780076544',rentStock:2,saleStock:2,bookings:[{start:'2026-11-02',end:'2026-11-05',qty:2}],official:'https://www.sony.com.vn/interchangeable-lens-cameras/products/ilce-6400',desc:'Dòng mirrorless linh hoạt, phù hợp chụp chân dung, du lịch và sáng tạo nội dung.',spec:['Cảm biến APS-C','Lấy nét nhanh','Ống kính thay đổi được','Phù hợp chụp ảnh & video']},
@@ -82,7 +98,168 @@ function orderReceipt(id){const o=readOrders().find(x=>x.id===id);if(!o){app.inn
  app.innerHTML=`<section class="page"><div class="wrap" style="max-width:850px"><div class="panel invoice" id="receiptPrint"><div style="text-align:center"><div style="font-size:48px">✓</div><h1 style="font-size:33px">Đặt hàng thành công!</h1><p class="muted">Phiếu xác nhận đơn hàng LensLoop</p><h2>${esc(o.id)}</h2><p class="muted">Ngày tạo: ${new Date(o.created).toLocaleString('vi-VN')}</p></div><hr><div class="twocol"><div><h3>Người nhận</h3><p>${esc(o.recipient)}</p><p>${esc(o.contact||'Không cung cấp liên hệ')}</p><p>${esc(o.address)}${o.city?' · '+esc(o.city):''}</p></div><div><h3>Thông tin giao nhận</h3><p>${esc(o.shippingName)}</p><p>${esc(o.payment)}</p><p>Trạng thái: ${esc(o.status)}</p></div></div><h3>Chi tiết đơn hàng</h3>${o.items.map(c=>`<div class="summary"><span>${esc(c.name)}<br><small class="muted">${c.mode==='rent'?`Thuê ${esc(c.start)} → ${esc(c.end)} (${c.days} ngày)`:`Mua × ${c.qty}`}</small></span><strong>${money(c.price)}</strong></div>`).join('')}<hr><div class="summary"><span>Tiền hàng / phí thuê</span><strong>${money(o.goods)}</strong></div><div class="summary"><span>Phí vận chuyển</span><strong>${money(o.shippingFee)}</strong></div><div class="summary"><span>Tiền cọc hoàn trả</span><strong>${money(o.deposit)}</strong></div><div class="summary total"><span>Tổng tại bước đặt hàng</span><strong>${money(o.total)}</strong></div>${o.notes?`<p><strong>Ghi chú:</strong> ${esc(o.notes)}</p>`:''}${o.receiptType==='business'?`<p><strong>Tổ chức:</strong> ${esc(o.organization)}</p>`:''}<p class="muted" style="font-size:12px">Phiếu xác nhận đơn hàng; chứng từ thuế (nếu áp dụng) sẽ được cung cấp riêng theo quy định.</p></div><div class="receipt-actions" style="display:flex;flex-wrap:wrap;gap:12px"><button class="btn orange" onclick="window.print()">🖨 In / Lưu PDF</button><a href="#/orders" class="btn alt">Đơn hàng của tôi</a><a href="#/" class="btn alt">Về trang chủ</a></div></div></section>`;
 }
 function ordersPage(){let orders=readOrders();app.innerHTML=`<section class="page"><div class="wrap"><div class="eyebrow">LENSLOOP · ĐƠN HÀNG</div><h1>Đơn hàng của tôi</h1>${orders.length?`<div class="panel">${orders.map(o=>`<div class="cartrow" style="grid-template-columns:1fr auto"><div><strong>${esc(o.id)}</strong><p class="muted">${new Date(o.created).toLocaleString('vi-VN')} · ${o.items.length} mặt hàng · ${esc(o.shippingName)}</p><p>${esc(o.status)} · <strong>${money(o.total)}</strong></p></div><a class="btn alt small" href="#/order/${encodeURIComponent(o.id)}">Xem phiếu</a></div>`).join('')}</div>`:`<div class="panel empty"><h2>Chưa có đơn hàng</h2><p class="muted">Đơn hàng tạo từ thiết bị này sẽ xuất hiện tại đây.</p><a class="btn" href="#/rent">Khám phá máy ảnh</a></div>`}</div></section>`}
-function tradein(){app.innerHTML=`<section class="page"><div class="wrap"><div class="eyebrow">LENSLOOP · TRADE-IN</div><h1>Thu cũ đổi mới</h1><p class="muted">Khám phá giá trị thiết bị hiện tại và phương án nâng cấp lên mẫu máy yêu thích.</p><div class="detail"><form class="panel" id="tradeForm"><h3>Ước tính giá thu lại</h3><div class="formrow"><label>Máy ảnh bạn đang có</label><input class="field" id="oldModel" placeholder="Ví dụ: Sony A6400" required maxlength="80"></div><div class="formrow"><label>Giá mua ban đầu (VNĐ)</label><input class="field" type="number" id="oldPrice" min="100000" max="300000000" value="15000000" required></div><div class="formrow"><label>Tình trạng máy</label><select class="field" id="oldCondition"><option value="0.65">Tốt — hoạt động ổn định, ngoại hình đẹp</option><option value="0.5">Khá — có dấu hiệu sử dụng</option><option value="0.3">Cần kiểm tra / có lỗi</option></select></div><div class="formrow"><label>Máy muốn đổi sang</label><select class="field" id="newModel">${products.filter(p=>p.sale>0).map(p=>`<option value="${p.id}">${p.name} — ${money(p.sale)}</option>`).join('')}</select></div><button class="btn orange" type="submit">Tính chênh lệch tham khảo</button><p class="muted" style="font-size:12px">Giá trị ước tính được tính tự động; mức thu cuối cùng cần kiểm tra trực tiếp thiết bị.</p></form><div class="panel"><h3>Quy trình dự kiến</h3><p>1. Khách khai báo model và tình trạng.</p><p>2. Nhận mức giá ước tính không ràng buộc.</p><p>3. Nhân viên kiểm tra ngoại hình, số serial, cảm biến, màn trập và phụ kiện trước khi báo giá thật.</p><p>4. Khách quyết định đổi máy hoặc không.</p><div id="tradeResult" class="notice">Điền thông tin để xem ước tính.</div><p class="muted">Mọi dữ liệu chỉ xử lý trên trình duyệt; không gửi thông tin máy lên máy chủ.</p></div></div></div></section>`;document.getElementById('tradeForm').onsubmit=e=>{e.preventDefault();let old=Number(document.getElementById('oldPrice').value),factor=Number(document.getElementById('oldCondition').value),p=products.find(x=>x.id===document.getElementById('newModel').value);let estimated=Math.round(old*factor/10000)*10000;document.getElementById('tradeResult').innerHTML=`Giá trị ước tính: <strong>${money(estimated)}</strong><br>Giá máy chọn: <strong>${money(p.sale)}</strong><br>Chênh lệch dự kiến: <strong>${money(Math.max(0,p.sale-estimated))}</strong><br><small>Giá trị cuối cùng được xác nhận sau khi kiểm tra tình trạng thiết bị.</small>`}}
+function tradein(){app.innerHTML=`<section class="page"><div class="wrap"><div class="eyebrow">LENSLOOP · TRADE-IN</div><h1>Thu cũ đổi mới</h1><p class="muted">Khám phá giá trị thiết bị hiện tại và phương án nâng cấp lên mẫu máy yêu thích.</p><div class="detail"><form class="panel" id="tradeForm"><h3>Ước tính giá thu lại</h3><div class="formrow"><label>Máy ảnh bạn đang có</label><input class="field" id="oldModel" placeholder="Ví dụ: Sony A6400" required maxlength="80"></div><div class="formrow"><label>Giá mua ban đầu (VNĐ)</label><input class="field" type="number" id="oldPrice" min="100000" max="300000000" value="15000000" required></div><div class="formrow"><label>Tình trạng máy</label><select class="field" id="oldCondition"><option value="0.65">Tốt — hoạt động ổn định, ngoại hình đẹp</option><option value="0.5">Khá — có dấu hiệu sử dụng</option><option value="0.3">Cần kiểm tra / có lỗi</option></select></div><div class="formrow"><label>Máy muốn đổi sang</label><select class="field" id="newModel">${products.filter(p=>p.sale>0).map(p=>`<option value="${p.id}">${p.name} — ${money(p.sale)}</option>`).join('')}</select></div><button class="btn orange" type="submit">Tính chênh lệch tham khảo</button><p class="muted" style="font-size:12px">Giá trị ước tính được tính tự động; mức thu cuối cùng cần kiểm tra trực tiếp thiết bị.</p></form><div class="panel"><h3>Quy trình dự kiến</h3><p>1. Khách khai báo model và tình trạng.</p><p>2. Nhận mức giá ước tính không ràng buộc.</p><p>3. Nhân viên kiểm tra ngoại hình, số serial, cảm biến, màn trập và phụ kiện trước khi báo giá thật.</p><p>4. Khách có thể tạo yêu cầu kiểm tra mô phỏng, chọn kênh liên hệ và chủ động nhắn qua Facebook Page.</p><p>5. Nhân viên thực tế cần kiểm tra máy, phụ kiện và serial rồi mới báo giá thu cuối.</p><p>6. Khách chấp nhận hoặc từ chối mức giá cuối và hoàn tất giao nhận riêng (mô phỏng).</p><div id="tradeResult" class="notice">Điền thông tin để xem ước tính.</div><p class="muted">Mọi dữ liệu chỉ xử lý trên trình duyệt; không gửi thông tin máy lên máy chủ.</p></div></div></div></section>`;document.getElementById('tradeForm').onsubmit=e=>{e.preventDefault();let old=Number(document.getElementById('oldPrice').value),factor=Number(document.getElementById('oldCondition').value),p=products.find(x=>x.id===document.getElementById('newModel').value);let estimated=Math.round(old*factor/10000)*10000;document.getElementById('tradeResult').innerHTML=`Giá trị ước tính: <strong>${money(estimated)}</strong><br>Giá máy chọn: <strong>${money(p.sale)}</strong><br>Chênh lệch dự kiến: <strong>${money(Math.max(0,p.sale-estimated))}</strong><br><small>Giá trị cuối cùng được xác nhận sau khi kiểm tra tình trạng thiết bị.</small>`}}
+/* LensLoop trade-in follow-up: demonstration only; never automatically transmits personal data. */
+function setupTradeInFollowup(){
+  const form=document.getElementById('tradeForm');
+  const result=document.getElementById('tradeResult');
+  if(!form||!result)return;
+  const view=document.createElement('section');
+  view.id='tradeFollowup';
+  view.innerHTML=`
+    <style>
+      #tradeFollowup{margin-top:22px;border-top:1px solid #dae2dc;padding-top:17px}
+      #tradeFollowup .ti-step{margin:14px 0;padding:16px;border:1px solid #dde6df;border-radius:14px;background:#f8faf8}
+      #tradeFollowup .ti-row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+      #tradeFollowup .ti-actions{display:flex;gap:9px;flex-wrap:wrap;align-items:center;margin-top:12px}
+      #tradeFollowup .ti-disclaimer{font-size:12px;color:#57685e;line-height:1.55}
+      #tradeFollowup .ti-step h3{margin-top:0}
+      #tradeFollowup .ti-step[hidden]{display:none}
+      #tradeFollowup .ti-check{display:flex;gap:9px;align-items:flex-start;margin:9px 0;font-size:13px}
+      #tradeFollowup .ti-check input{margin-top:3px}
+      #tradeFollowup input,#tradeFollowup select,#tradeFollowup textarea{max-width:100%}
+      @media(max-width:680px){#tradeFollowup .ti-row{grid-template-columns:1fr}}
+    </style>
+    <h3>Sau khi tính giá tham khảo, tiếp theo là gì?</h3>
+    <p class='ti-disclaimer'>Lộ trình: ước tính → lưu yêu cầu kiểm tra → chủ động liên hệ Page → nhân viên kiểm tra máy và báo giá cuối → khách chấp nhận hoặc từ chối. <strong>Website sinh viên chỉ mô phỏng quy trình; không có nhân viên tự động nhận yêu cầu.</strong></p>
+    <div class='ti-step' id='tiSavedRecord' hidden><h3>Yêu cầu demo gần nhất trên thiết bị</h3><p id='tiSavedRecordText'></p><button type='button' class='btn alt small' id='tiDiscardSaved'>Xóa yêu cầu cũ</button></div>
+    <div class='ti-step' id='tiStartHint'><p>Hãy tính giá ở biểu mẫu bên trái để bắt đầu bước tiếp theo.</p></div>
+    <form class='ti-step' id='tiRequestForm' hidden>
+      <h3>1. Tạo yêu cầu kiểm tra (mô phỏng)</h3>
+      <p class='ti-disclaimer'>Chỉ dùng tên và thông tin liên hệ giả định. Không nhập số điện thoại thật, email thật, CCCD hoặc thông tin nhạy cảm.</p>
+      <div class='ti-row'>
+        <div class='formrow'><label for='tiAlias'>Tên thử nghiệm</label><input class='field' id='tiAlias' required maxlength='60' placeholder='Ví dụ: Khách mẫu 01'></div>
+        <div class='formrow'><label for='tiContact'>Liên hệ giả định</label><input class='field' id='tiContact' required maxlength='80' placeholder='Ví dụ: messenger-demo-01'></div>
+      </div>
+      <div class='ti-row'>
+        <div class='formrow'><label for='tiChannel'>Kênh liên hệ</label><select class='field' id='tiChannel'><option>Facebook Page / Messenger</option><option>Điện thoại (demo)</option><option>Email (demo)</option></select></div>
+        <div class='formrow'><label for='tiDate'>Ngày muốn kiểm tra máy</label><input class='field' id='tiDate' type='date' required></div>
+      </div>
+      <div class='formrow'><label for='tiLocation'>Hình thức kiểm tra dự kiến</label><select class='field' id='tiLocation'><option>Gặp tại điểm hẹn ở Hà Nội</option><option>Thỏa thuận giao nhận với nhân viên</option></select></div>
+      <div class='formrow'><label for='tiNotes'>Phụ kiện và ghi chú tình trạng</label><textarea class='field' id='tiNotes' rows='2' maxlength='350' placeholder='Ví dụ: pin, sạc, ống kính kit; ngoại hình khá'></textarea></div>
+      <label class='ti-check'><input type='checkbox' id='tiConsent' required><span>Tôi hiểu đây là dữ liệu giả định, chỉ lưu trên thiết bị này, không phải yêu cầu đặt lịch được gửi đến LensLoop.</span></label>
+      <button class='btn orange' type='submit'>Tạo phiếu yêu cầu thử nghiệm</button>
+    </form>
+    <div class='ti-step' id='tiReceipt' hidden>
+      <h3>2. Nhận mã yêu cầu và liên hệ</h3><p id='tiReceiptInfo'></p>
+      <p class='ti-disclaimer'>Trong hoạt động thật, nhân viên chỉ có thể biết yêu cầu khi khách chủ động liên hệ qua Page hoặc một hệ thống tiếp nhận được triển khai sau này. <strong>Nút dưới đây không tự gửi tin nhắn.</strong></p>
+      <div class='ti-actions'>
+        <button type='button' class='btn alt small' id='tiCopy'>Sao chép thông tin yêu cầu</button>
+        <a class='btn orange small' href='https://www.facebook.com/share/18vv5PKXBc/' target='_blank' rel='noopener noreferrer'>Mở Facebook Page để nhắn tin</a>
+      </div>
+    </div>
+    <form class='ti-step' id='tiInspectForm' hidden>
+      <h3>3. Kiểm tra máy và báo giá cuối (demo)</h3>
+      <p class='ti-disclaimer'>Trong thực tế, nhân viên kiểm tra thiết bị trực tiếp rồi mới chốt mức thu. Để trải nghiệm quy trình, người hướng dẫn giả lập việc kiểm tra và nhập giá cuối dưới đây.</p>
+      <label class='ti-check'><input type='checkbox' class='tiInspectorCheck' required><span>Đã đối chiếu model, số serial, ngoại hình và các nút điều khiển (mô phỏng)</span></label>
+      <label class='ti-check'><input type='checkbox' class='tiInspectorCheck' required><span>Đã kiểm tra cảm biến, màn trập và khả năng hoạt động (mô phỏng)</span></label>
+      <label class='ti-check'><input type='checkbox' class='tiInspectorCheck' required><span>Đã đối chiếu pin, sạc, ống kính và phụ kiện (mô phỏng)</span></label>
+      <div class='formrow'><label for='tiFinalPrice'>Mức thu cuối giả định (VNĐ)</label><input class='field' id='tiFinalPrice' type='number' min='0' max='300000000' step='10000' required></div>
+      <button class='btn orange' type='submit'>Tạo báo giá cuối (demo)</button>
+    </form>
+    <div class='ti-step' id='tiDecision' hidden><h3>4. Xác nhận quyết định</h3><p id='tiFinalSummary'></p>
+      <div class='ti-actions'><button type='button' class='btn orange small' id='tiAccept'>Đồng ý (demo)</button><button type='button' class='btn alt small' id='tiDecline'>Không đồng ý (demo)</button></div>
+      <p id='tiDecisionStatus' class='ti-disclaimer'></p><a class='btn alt small' id='tiContinueBuy' href='#/buy' hidden>Xem danh mục máy nâng cấp</a>
+    </div>
+    <button type='button' class='btn alt small' id='tiResetDemo' hidden>Xóa dữ liệu thử nghiệm</button>
+  `;
+  result.insertAdjacentElement('afterend',view);
+  const $=id=>document.getElementById(id);
+  const state={quote:null,request:null,finalValue:null};
+  const currency=v=>Number(v).toLocaleString('vi-VN')+'đ';
+  function showLastSaved(){
+    let saved=null;try{saved=JSON.parse(localStorage.getItem('lensloop_tradein_demo_v1')||'null')}catch(err){}
+    if(saved&&saved.id&&saved.oldModel){
+      $('tiSavedRecord').hidden=false;
+      $('tiSavedRecordText').textContent=saved.id+' · '+saved.oldModel+' → '+saved.upgradeName+' · Trạng thái: '+saved.status+'. Đây là yêu cầu mô phỏng, chưa gửi nhân viên.';
+    }else{$('tiSavedRecord').hidden=true}
+  }
+  function keep(){if(!state.request)return;try{localStorage.setItem('lensloop_tradein_demo_v1',JSON.stringify(state.request))}catch(err){}showLastSaved()}
+  showLastSaved();
+  $('tiDiscardSaved').addEventListener('click',function(){try{localStorage.removeItem('lensloop_tradein_demo_v1')}catch(err){}showLastSaved()});
+  const localNow=new Date();$('tiDate').min=new Date(localNow.getTime()-localNow.getTimezoneOffset()*60000).toISOString().slice(0,10);
+
+  function summary(){
+    if(!state.request)return '';
+    const x=state.request;
+    return [
+      'LENSLOOP / YÊU CẦU THU CŨ ĐỔI MỚI (DEMO)',
+      'Mã tham khảo: '+x.id,
+      'Máy đang có: '+x.oldModel,
+      'Ước tính thu ban đầu: '+currency(x.estimated),
+      'Máy muốn nâng cấp: '+x.upgradeName,
+      'Giá máy nâng cấp: '+currency(x.upgradePrice),
+      'Chênh lệch tham khảo: '+currency(Math.max(0,x.upgradePrice-x.estimated)),
+      'Dự kiến kiểm tra: '+x.appointment,
+      'Kênh trao đổi: '+x.channel,
+      'Hình thức: '+x.location,
+      'Ghi chú: '+x.notes,
+      'Chú ý: Đây là bản mô phỏng, chưa phải đơn đặt lịch hoặc báo giá thật.'
+    ].join('\n');
+  }
+  // Runs after the existing estimate handler; does not change its formula.
+  form.addEventListener('submit',function(){
+    const price=Number($('oldPrice').value);
+    const condition=Number($('oldCondition').value);
+    const upgrade=products.find(p=>p.id===$('newModel').value);
+    if(!upgrade||!Number.isFinite(price)||price<100000||!$('oldModel').value.trim())return;
+    state.quote={oldModel:$('oldModel').value.trim(),estimated:Math.round(price*condition/10000)*10000,
+      upgradeId:upgrade.id,upgradeName:upgrade.name,upgradePrice:upgrade.sale};
+    state.request=null;state.finalValue=null;
+    $('tiStartHint').hidden=true;$('tiRequestForm').hidden=false;$('tiRequestForm').reset();
+    $('tiReceipt').hidden=true;$('tiInspectForm').hidden=true;$('tiDecision').hidden=true;$('tiResetDemo').hidden=true;$('tiContinueBuy').hidden=true;
+  });
+  $('tiRequestForm').addEventListener('submit',function(e){
+    e.preventDefault();if(!state.quote||!$('tiConsent').checked)return;
+    const x={...state.quote,id:'LL-TI-'+Date.now().toString(36).slice(-7).toUpperCase(),
+      alias:$('tiAlias').value.trim(),demoContact:$('tiContact').value.trim(),
+      channel:$('tiChannel').value,appointment:$('tiDate').value,
+      location:$('tiLocation').value,notes:$('tiNotes').value.trim(),
+      status:'LOCAL_REQUEST',createdAt:new Date().toISOString()};
+    if(!x.alias||!x.demoContact||!x.appointment)return;
+    state.request=x;keep();
+    $('tiReceiptInfo').textContent='Mã yêu cầu: '+x.id+' · Ngày kiểm tra dự kiến: '+x.appointment+' · Kênh: '+x.channel;
+    $('tiReceipt').hidden=false;$('tiInspectForm').hidden=false;$('tiDecision').hidden=true;$('tiResetDemo').hidden=false;
+    $('tiFinalPrice').value=String(x.estimated);
+  });
+  $('tiCopy').addEventListener('click',function(){
+    const content=summary();if(!content)return;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(content).then(()=>{this.textContent='Đã sao chép'}).catch(()=>window.prompt('Sao chép thông tin:',content));
+    }else{window.prompt('Sao chép thông tin:',content)}
+  });
+  $('tiInspectForm').addEventListener('submit',function(e){
+    e.preventDefault();if(!state.request)return;
+    const final=Number($('tiFinalPrice').value);
+    if(!Number.isFinite(final)||final<0||final>300000000)return;
+    state.finalValue=final;state.request.finalValue=final;state.request.status='FINAL_QUOTE_SIMULATED';keep();
+    $('tiFinalSummary').textContent='Giá thu cuối giả định: '+currency(final)+
+      '. Giá máy nâng cấp: '+currency(state.request.upgradePrice)+
+      '. Chênh lệch cuối: '+currency(Math.max(0,state.request.upgradePrice-final))+'.';
+    $('tiDecisionStatus').textContent='Đây không phải báo giá của nhân viên thật.';
+    $('tiDecision').hidden=false;$('tiContinueBuy').hidden=true;
+    $('tiAccept').disabled=false;$('tiDecline').disabled=false;
+  });
+  function finish(accept){
+    if(!state.request||state.finalValue===null)return;
+    state.request.status=accept?'ACCEPTED_DEMO':'DECLINED_DEMO';keep();
+    $('tiDecisionStatus').textContent=accept?
+      'Đã đồng ý trong bản mô phỏng. Khi kinh doanh thật, bước tiếp theo cần biên bản kiểm tra, xác nhận hai bên, giao nhận và thanh toán riêng. Không tự động khấu trừ vào giỏ hàng.':
+      'Đã từ chối báo giá trong bản mô phỏng. Không phát sinh giao dịch hoặc chi phí.';
+    $('tiAccept').disabled=true;$('tiDecline').disabled=true;$('tiContinueBuy').hidden=!accept;
+  }
+  $('tiAccept').addEventListener('click',()=>finish(true));
+  $('tiDecline').addEventListener('click',()=>finish(false));
+  $('tiResetDemo').addEventListener('click',function(){
+    try{localStorage.removeItem('lensloop_tradein_demo_v1')}catch(err){}
+    state.request=null;state.finalValue=null;
+    $('tiReceipt').hidden=true;$('tiInspectForm').hidden=true;$('tiDecision').hidden=true;
+    $('tiRequestForm').reset();this.hidden=true;$('tiContinueBuy').hidden=true;showLastSaved();
+  });
+}
+const _lensloopTradeinOriginal=tradein;
+tradein=function(){_lensloopTradeinOriginal();setupTradeInFollowup()};
+
 function about(){app.innerHTML=`<section class="page"><div class="wrap"><div class="eyebrow">ABOUT LENSLOOP</div><h1>Rent it. Shoot it. Own it.</h1><div class="detail"><div><h2>Máy ảnh phù hợp với từng khoảnh khắc.</h2><p>LensLoop là nền tảng thương mại điện tử kết hợp dịch vụ cho thuê và bán máy ảnh dành cho sinh viên, người mới bắt đầu và người sáng tạo nội dung.</p><p>Chúng tôi muốn khách hàng có lựa chọn linh hoạt: thuê khi chỉ cần dùng ngắn hạn, mua khi muốn sở hữu lâu dài, hoặc cân nhắc trải nghiệm thuê trước khi mua.</p><p>Điểm khác biệt của LensLoop là trải nghiệm thuê và mua trong cùng một cửa hàng, với thông tin giá và điều kiện rõ ràng. Chúng tôi hướng đến trải nghiệm chọn máy rõ ràng và thuận tiện.</p></div><div class="panel"><h3>Cam kết của LensLoop</h3><p>✓ Minh bạch: thông tin được trình bày rõ ràng trước khi lựa chọn.</p><p>✓ Trải nghiệm đơn giản và dễ theo dõi.</p><p>✓ Tôn trọng quyền riêng tư: chỉ yêu cầu thông tin liên hệ giả định khi thử đặt hàng, không yêu cầu giấy tờ tùy thân.</p><p>✓ Thông tin về tình trạng thiết bị được trình bày theo từng sản phẩm.</p></div></div></div></section>`}
 function policies(){app.innerHTML=`<section class="page"><div class="wrap"><div class="eyebrow">LENSLOOP · CUSTOMER CARE</div><h1>Chính sách & hỗ trợ khách hàng</h1><p class="muted">Thông tin giao nhận, thuê máy, cọc thiết bị, mua bán, đổi trả và dữ liệu cá nhân. Các điều khoản áp dụng cho từng đơn được hiển thị trước khi khách xác nhận.</p><div class="policylist">
 <div class="panel"><h2>01. Giao nhận & kiểm tra thiết bị</h2><h3>Phạm vi phục vụ</h3><p>LensLoop nhận yêu cầu giao/nhận tại Hà Nội; thời điểm và địa điểm cụ thể được xác nhận theo lịch, khu vực giao và tình trạng sản phẩm.</p><h3>Phương thức và biểu phí</h3><p>Nhận tại điểm hẹn: 0₫; giao tiêu chuẩn: 35.000₫; giao nhanh: 65.000₫. Phí hiển thị trong giỏ hàng và được cộng vào tổng trước khi xác nhận. Mốc giao là thời gian ước tính, không phải cam kết tuyệt đối.</p><h3>Biên bản bàn giao</h3><p>Bên giao và bên nhận cùng đối chiếu model, số serial, ngoại hình, cảm biến, màn hình, ống kính, pin, sạc, thẻ nhớ (nếu có) và phụ kiện đi kèm. Ghi nhận ảnh tình trạng thiết bị khi nhận và khi trả, có xác nhận của hai bên.</p><h3>Giao hàng không thành công</h3><p>Nếu sai thông tin liên hệ hoặc không thể nhận theo lịch, khách được liên hệ để sắp xếp lại; chi phí giao phát sinh phải được thống nhất trước khi thực hiện.</p></div>
